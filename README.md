@@ -1,6 +1,6 @@
 # NoteFlow AI - AI-Powered Note Taking App
 
-A modern, full-stack note-taking application built with Next.js, TypeScript, MongoDB, and OpenAI integration.
+A modern, full-stack note-taking application built with Next.js, TypeScript, MongoDB, and Google Gemini AI integration.
 
 ## Features
 
@@ -33,14 +33,14 @@ A modern, full-stack note-taking application built with Next.js, TypeScript, Mon
 - **bcryptjs** for password hashing
 
 ### AI Integration
-- **OpenAI API** (GPT-3.5-turbo) for AI features
+- **Google Gemini API** (gemini-1.5-flash) for AI features
 
 ## Getting Started
 
 ### Prerequisites
 - Node.js 18+ and npm
 - MongoDB database (local or MongoDB Atlas)
-- OpenAI API key
+- Google Gemini API key
 
 ### Installation
 
@@ -66,9 +66,15 @@ A modern, full-stack note-taking application built with Next.js, TypeScript, Mon
    NEXTAUTH_URL=http://localhost:3000
    NEXTAUTH_SECRET=your_nextauth_secret_key
    
-   # OpenAI
-   OPENAI_API_KEY=your_openai_api_key
+   # Google Gemini AI
+   GOOGLE_GEMINI_API_KEY=your_google_gemini_api_key
    ```
+   
+   **To get a Google Gemini API key:**
+   1. Go to https://makersuite.google.com/app/apikey
+   2. Sign in with your Google account
+   3. Click "Create API Key"
+   4. Copy the API key and add it to your `.env.local` file
 
    To generate a `NEXTAUTH_SECRET`, you can run:
    ```bash
@@ -173,7 +179,7 @@ Make sure to set all environment variables in your hosting platform:
 - `MONGODB_URI`
 - `NEXTAUTH_URL` (your production URL)
 - `NEXTAUTH_SECRET`
-- `OPENAI_API_KEY`
+- `GOOGLE_GEMINI_API_KEY`
 
 ## Development
 
